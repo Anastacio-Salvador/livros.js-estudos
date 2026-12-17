@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        b) Elaborar um programa para uma pizzaria, o qual leia o valor total de
+uma conta e quantos clientes vão pagá-la. Calcule e informe o valor a ser
+pago por cliente.
+Exemplo:
+Valor da Conta R$: 90.00
+Número de Clientes: 3
+Valor por cliente R$: 30.00
+        */
+
+        //Entrada do valor da conta dos clientes e numero de clientes da mesa
+        var valorConta = Number(prompt("Insira o Valor da Conta"));
+        var numCliente = Number(prompt("Insira o Numero de Clientes da tua mesa"));
+
+        //Calculo do valor total por cliente 
+        var valorCliente = (valorConta/numCliente);
+
+        //Saida do valor pago por cliente 
+        alert(" Valor da conta: "+valorConta+"\n Número de Cliente: "+numCliente+"\n Valor por Cliente: "+valorCliente);
+    
+    </script>
+</body>
+</html>

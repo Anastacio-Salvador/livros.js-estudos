@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        c) Elaborar um programa para uma loja, o qual leia o preço de um produto e
+informe as opções de pagamento da loja. Calcule e informe o valor para
+pagamento à vista com 10% de desconto e o valor em 3x.
+Exemplo:
+Preço R$: 60.00
+À Vista R$: 54.00
+Ou 3x de R$: 20.00
+        */
+
+        //Entrada do preço do produto de uma loja qualquer
+        var preco = Number(prompt("Insira o preço do produto?"));
+        
+        // Calculo da opções de pagamento
+        var aVista = (preco - (preco / 10));
+        var parcela = (preco / 3);
+
+        // Saida do preço e as opções de pagamento
+        alert("Preço kz: "+preco+ "\n À vista kz: "+aVista+"\n Ou 3x de kz: "+parcela)
+    </script>
+</body>
+</html>
